@@ -1,0 +1,30 @@
+{
+  "name": "express-checkpoint",
+  "version": "1.0.0",
+  "description": "Gomycode express checkpoint ",
+  "keywords": [
+    "Express",
+    "server",
+    "side",
+    "gomycode"
+  ],
+  "homepage": "https://github.com/alexbart/gomycode_express_checkpoint#readme",
+  "bugs": {
+    "url": "https://github.com/alexbart/gomycode_express_checkpoint/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexbart/gomycode_express_checkpoint.git"
+  },
+  "license": "ISC",
+  "author": "Alex Kiprop",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "test",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
